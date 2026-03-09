@@ -1,36 +1,56 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ☕ Starbucks Senses
 
-## Getting Started
+**A Premium Digital Experience for the Luxury Fragrance Collection.**
 
-First, run the development server:
+Starbucks Senses is an immersive, high-end web experience designed to showcase the intersection of premium coffee culture and luxury perfumery. This project features high-performance animations, interactive storytelling, and a sophisticated editorial design.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## ✨ Key Features
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- **Luxury Hero Section**: Featuring dynamic typography, particle effects, and high-resolution product photography with 3D perspective interactions.
+- **Interactive Storytelling**: A cinematic "Scent Story" section that guides users through the concept of the collection.
+- **Product Showcase**: A refined display of the collection (Espresso Noir, Vanilla Cloud, Matcha Bloom) with detailed notes and pricing.
+- **Immersive Ingredients**: A dedicated section exploring the raw essences of the fragrances with parallax effects.
+- **Premium Aesthetics**: Built with a "dark luxury" color palette, sophisticated typography (Cormorant Garamond, Playfair Display), and glassmorphism.
+- **Performance Optimized**: Leveraging Next.js 16 (Turbopack), Framer Motion, and optimized image assets for a fluid user experience.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🛠️ Tech Stack
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- **Framework**: [Next.js 16 (App Router)](https://nextjs.org/)
+- **Styling**: [Tailwind CSS 4](https://tailwindcss.com/)
+- **Animations**: [Framer Motion](https://www.framer.com/motion/)
+- **State & Hooks**: Custom interactive hooks (e.g., `useMouse3D`)
+- **Typography**: Google Fonts (Cormorant Garamond, Playfair Display, DM Sans)
+- **Icons**: Lucide React & Custom SVG Icons
 
-## Learn More
+## 🚀 Getting Started
 
-To learn more about Next.js, take a look at the following resources:
+1. **Clone the repository**:
+   ```bash
+   git clone https://github.com/Vatsal1805/Starbucks.git
+   ```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+2. **Install dependencies**:
+   ```bash
+   npm install
+   ```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+3. **Run the development server**:
+   ```bash
+   npm run dev
+   ```
 
-## Deploy on Vercel
+4. **Open the site**:
+   Navigate to [http://localhost:3000](http://localhost:3000)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 🎨 Design System
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **Backgrounds**: `#0D1F1B` (Deep Emerald), `#F5EDD6` (Parchment Cream)
+- **Accents**: `#CBA135` (Starbucks Gold)
+- **Typography**: 
+  - Headlines: Cormorant Garamond
+  - Body: DM Sans
+  - Accents: Playfair Display (Italic)
+
+---
+
+Built with ❤️ by [Vatsal1805](https://github.com/Vatsal1805)
